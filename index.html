@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tienda Online</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <script src="./js/data.js"></script>
+  </head>
+  <body>
+    <header>
+      <figure class="logo">
+        <img
+          src="https://images.vexels.com/media/users/3/142860/isolated/lists/3b874e1bacfab0d586c5534cc0c9b637-logo-cuadrado-azul-estrella.png"
+          alt="Logo Tienda Online"
+        />
+      </figure>
+      <h1>Gestión de Productos</h1>
+    </header>
+
+    <main>
+      <form id="formulario" class="s1">
+        <h2 class="filtros">Filtros de Búsqueda</h2>
+        <div class="aply">
+          <div class="nombreP">
+            <p class="titlefilter">Nombre del producto</p>
+            <label for="nombre"></label>
+            <input
+              id="nombre"
+              name="nombre"
+              type="text"
+              placeholder="Buscar por nombre de producto..."
+            />
+          </div>
+          <div class="rangprecio">
+            <p class="titlefilter">Rango de Precio</p>
+            <div class="contprecios">
+              <label for="preciomin"></label>
+              <input
+                id="preciomin"
+                name="preciomin"
+                type="number"
+                placeholder="50"
+              />
+              <hr />
+              <label for="preciomax"></label>
+              <input
+                id="preciomax"
+                name="preciomax"
+                type="number"
+                name="preciomax"
+                placeholder="5.000"
+              />
+            </div>
+          </div>
+        </div>
+        <button id="btnFiltrar" class="filtrar" type="submit">Filtrar</button>
+      </form>
+      <section class="s1">
+        <h2 class="titulo">Productos Filtrados</h2>
+        <div id="filtrados" class="contarticulos">
+          <!-- <article class="producto">
+            <figure>
+              <img
+                src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-card-40-17pro-202509_FMT_WHH?wid=508&hei=472&fmt=p-jpg&qlt=95&.v=WVVFRzUzVk1oblJhbW9PbGNSU25ja3doNjVzb1FWSTVwZWJJYThYTHlrNzQzbUlIR1RvazhDRHNOQlYvM3g2dFIwdkZSSnBZYjhOaHBpM2lkYTFBUEZHTmVoMWFVZloyU3lqdmZCOUFEeDF6K2N6UFd4K21VWHNnbWZBQ3hSanQ"
+                alt="iPhone 17"
+              />
+              <div class="star">
+                <i class="fa-solid fa-star starama"></i>
+                <p>Descatado</p>
+              </div>
+            </figure>
+            <p class="tipo">Teléfono</p>
+            <h3>iPhone 17</h3>
+            <p class="idp">SKU: ZR-45B3</p>
+            <p class="stock"></p>
+            <p class="precio">1.469€</p>
+          </article> -->
+        </div>
+      </section>
+      <section class="s1">
+        <h2 class="titulo">Productos Destacados</h2>
+        <div id="favoritos" class="contarticulos">
+          <!-- <article class="producto">
+            <figure>
+              <img
+                src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-card-40-17pro-202509_FMT_WHH?wid=508&hei=472&fmt=p-jpg&qlt=95&.v=WVVFRzUzVk1oblJhbW9PbGNSU25ja3doNjVzb1FWSTVwZWJJYThYTHlrNzQzbUlIR1RvazhDRHNOQlYvM3g2dFIwdkZSSnBZYjhOaHBpM2lkYTFBUEZHTmVoMWFVZloyU3lqdmZCOUFEeDF6K2N6UFd4K21VWHNnbWZBQ3hSanQ"
+                alt="iPhone 17"
+              />
+              <div class="star">
+                <i class="fa-solid fa-star starama"></i>
+                <p>Descatado</p>
+              </div>
+            </figure>
+            <p class="tipo">Teléfono</p>
+            <h3>iPhone 17</h3>
+            <p class="idp">SKU: ZR-45B3</p>
+            <p class="precio">1.469€</p>
+          </article>
+          <article class="producto">
+            <figure>
+              <img
+                src="https://m.media-amazon.com/images/I/61Ml-IP+73L.jpg"
+                alt="iPhone 16"
+              />
+              <div class="star">
+                <i class="fa-solid fa-star starama"></i>
+                <p>Descatado</p>
+              </div>
+            </figure>
+            <p class="tipo">Teléfono</p>
+            <h3>iPhone 16</h3>
+            <p class="idp">SKU: ZR-45A</p>
+            <p class="precio">859€</p>
+          </article> -->
+        </div>
+      </section>
+      <section class="s1">
+        <h2 class="titulo">Todos los Productos</h2>
+        <div id="todos" class="contarticulos">
+          <!-- <article class="producto">
+                    <figure>
+                        <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-card-40-17pro-202509_FMT_WHH?wid=508&hei=472&fmt=p-jpg&qlt=95&.v=WVVFRzUzVk1oblJhbW9PbGNSU25ja3doNjVzb1FWSTVwZWJJYThYTHlrNzQzbUlIR1RvazhDRHNOQlYvM3g2dFIwdkZSSnBZYjhOaHBpM2lkYTFBUEZHTmVoMWFVZloyU3lqdmZCOUFEeDF6K2N6UFd4K21VWHNnbWZBQ3hSanQ" alt="iPhone 17">
+                        <div class="star">
+                            <i class="fa-regular fa-star"></i>
+                            <p>Descatado</p>
+                        </div>
+                    </figure>
+                    <p class="tipo">Teléfono</p>
+                    <h3>iPhone 17</h3>
+                    <p class="idp">SKU: ZR-45B3</p>
+                    <p class="precio">1.499,00€</p>
+                </article> -->
+          <!-- <article class="producto">
+                    <figure>
+                        <img src="https://m.media-amazon.com/images/I/61Ml-IP+73L.jpg" alt="iPhone 17">
+                        <div class="star">
+                            <i class="fa-regular fa-star"></i>
+                            <p>Descatado</p>
+                        </div>
+                    </figure>
+                    <p class="tipo">Teléfono</p>
+                    <h3>iPhone 16</h3>
+                    <p class="idp">SKU: ZR-45A</p>
+                    <p class="precio">859€</p>
+                </article>
+                <article class="producto">
+                    <figure>
+                        <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mbp14-spaceblack-select-202410_FMT_WHH?wid=892&hei=820&fmt=jpeg&qlt=90&.v=YnlWZDdpMFo0bUpJZnBpZjhKM2M3YnRLQTZRakorT3p3YTRUbVA0N3dnbm9kcmNoRkhVQjllNW44R3VXNVFLNm5EL1p1ZmpNaCtMcDhOa3lIZDhWbWhhU2ZYeWJNaHI5aXZSOWk3dEhoQkx6STlJSlZ4M0pKaFh6c2piamliR2k" alt="iPhone 17">
+                        <div class="star">
+                            <i class="fa-regular fa-star"></i>
+                            <p>Descatado</p>
+                        </div>
+                    </figure>
+                    <p class="tipo">Portátil</p>
+                    <h3>MacBook Pro 16" (M4 Pro)</h3>
+                    <p class="idp">SKU: ZR-89X</p>
+                    <p class="precio">2.799€</p>
+                </article>
+                <article class="producto">
+                    <figure>
+                        <img src="https://static.k-tuin.com/media/catalog/product/cache/1/image/0dc2d03fe217f8c83829496872af24a0/m/a/macbook-air-15-pulgadas-chip-m4-azul-cielo.jpg" alt="iPhone 17">
+                        <div class="star">
+                            <i class="fa-regular fa-star"></i>
+                            <p>Descatado</p>
+                        </div>
+                    </figure>
+                    <p class="tipo">Portátil</p>
+                    <h3>MacBook Air 15" (M4)</h3>
+                    <p class="idp">SKU: ZR-45B3</p>
+                    <p class="precio">1.499€</p>
+                </article>
+                <article class="producto">
+                    <figure>
+                        <img src="https://rossellimac.es/cdn/shop/files/iPad_Pro_Cellular_11_in_4th_generation_Space_Gray_PDP_Image_Position-1b__ESES_a76d2d2c-324c-4934-a92f-1e573d6ce364.jpg?v=1689073477&width=1445" alt="iPhone 17">
+                        <div class="star">
+                            <i class="fa-regular fa-star"></i>
+                            <p>Descatado</p>
+                        </div>
+                    </figure>
+                    <p class="tipo">Tablet</p>
+                    <h3>iPad Pro 11" (M5)</h3>
+                    <p class="idp">SKU: IP-21C</p>
+                    <p class="precio">1.299€</p>
+                </article>
+                <article class="producto">
+                    <figure>
+                        <img src="https://media.ldlc.com/r1600/ld/products/00/06/13/36/LD0006133656.jpg" alt="iPhone 17">
+                        <div class="star">
+                            <i class="fa-regular fa-star"></i>
+                            <p>Descatado</p>
+                        </div>
+                    </figure>
+                    <p class="tipo">Tablet</p>
+                    <h3>iPad Air 11" (M3)</h3>
+                    <p class="idp">SKU: IP-19A</p>
+                    <p class="precio">649€</p>
+                </article>
+                <article class="producto">
+                    <figure>
+                        <img src="https://static.k-tuin.com/media/catalog/product/cache/1/image/0dc2d03fe217f8c83829496872af24a0/a/p/apple-watch-ultra-3-negro-carbon-2_1.jpg" alt="iPhone 17">
+                        <div class="star">
+                            <i class="fa-regular fa-star"></i>
+                            <p>Descatado</p>
+                        </div>
+                    </figure>
+                    <p class="tipo">Reloj</p>
+                    <h3>Apple Watch Ultra 3</h3>
+                    <p class="idp">SKU: AW-90U</p>
+                    <p class="precio">999€</p>
+                </article>
+                <article class="producto">
+                    <figure>
+                        <img src="https://manzanarota.com/wp-content/uploads/2019/07/apple-watch-s3-38-mm-pantalla-cristal-bateria.jpg" alt="iPhone 17">
+                        <div class="star">
+                            <i class="fa-regular fa-star"></i>
+                            <p>Descatado</p>
+                        </div>
+                    </figure>
+                    <p class="tipo">Reloj</p>
+                    <h3>Apple Watch SE 3 GPS</h3>
+                    <p class="idp">SKU: AW-80S</p>
+                    <p class="precio">269€</p>
+                </article>
+                <article class="producto">
+                    <figure>
+                        <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-pro-3-hero-select-202509_FMT_WHH?wid=752&hei=636&fmt=jpeg&qlt=90&.v=1758077264181" alt="iPhone 17">
+                        <div class="star">
+                            <i class="fa-regular fa-star"></i>
+                            <p>Descatado</p>
+                        </div>
+                    </figure>
+                    <p class="tipo">Auriculares</p>
+                    <h3>AirPods Pro 3</h3>
+                    <p class="idp">SKU: AP-33P</p>
+                    <p class="precio">349€</p>
+                </article>
+                <article class="producto">
+                    <figure>
+                        <img src="https://static.k-tuin.com/media/catalog/product/cache/1/image/0dc2d03fe217f8c83829496872af24a0/i/p/iphone-16-e-color-blanco-512gb.jpg" alt="iPhone 17">
+                        <div class="star">
+                            <i class="fa-regular fa-star"></i>
+                            <p>Descatado</p>
+                        </div>
+                    </figure>
+                    <p class="tipo">Teléfono</p>
+                    <h3>iPhone 16e</h3>
+                    <p class="idp">SKU: ZR-45C</p>
+                    <p class="precio">709€</p>
+                </article>
+                <article class="producto">
+                    <figure>
+                        <img src="https://media.ldlc.com/r1600/ld/products/00/06/27/63/LD0006276326.jpg" alt="iPhone 17">
+                        <div class="star">
+                            <i class="fa-regular fa-star"></i>
+                            <p>Descatado</p>
+                        </div>
+                    </figure>
+                    <p class="tipo">Reloj</p>
+                    <h3>Apple Watch Series 11 GPS</h3>
+                    <p class="idp">SKU: AP-44M</p>
+                    <p class="precio">449€</p>
+                </article>
+                <article class="producto">
+                    <figure>
+                        <img src="https://media.ldlc.com/r1600/ld/products/00/06/16/68/LD0006166842.jpg" alt="iPhone 17">
+                        <div class="star">
+                            <i class="fa-regular fa-star"></i>
+                            <p>Descatado</p>
+                        </div>
+                    </figure>
+                    <p class="tipo">Auriculares</p>
+                    <h3>AirPods Max</h3>
+                    <p class="idp">SKU: HP-20A</p>
+                    <p class="precio">579€</p>
+                </article>
+                <article class="producto">
+                    <figure>
+                        <img src="https://www.backmarket.es/cdn-cgi/image/format%3Dauto%2Cquality%3D75%2Cwidth%3D260/https://d2e6ccujb3mkqf.cloudfront.net/7b417ac2-62fd-44eb-a81b-9bef7457efcc-2_19c27daa-39f9-4d8d-b3a2-de3840ec860b.jpg" alt="iPhone 17">
+                        <div class="star">
+                            <i class="fa-regular fa-star"></i>
+                            <p>Descatado</p>
+                        </div>
+                    </figure>
+                    <p class="tipo">Portátil</p>
+                    <h3>Mac Mini (M4 Pro)</h3>
+                    <p class="idp">SKU: MM-45B3</p>
+                    <p class="precio">1.719€</p>
+                </article>
+                <article class="producto">
+                    <figure>
+                        <img src="https://static.k-tuin.com/media/catalog/product/cache/1/image/0dc2d03fe217f8c83829496872af24a0/i/p/iphone-17-pro-plata-5.jpg" alt="iPhone 17">
+                        <div class="star">
+                            <i class="fa-regular fa-star"></i>
+                            <p>Descatado</p>
+                        </div>
+                    </figure>
+                    <p class="tipo">Teléfono</p>
+                    <h3>iPhone 17 Pro</h3>
+                    <p class="idp">SKU: ZR-45B1</p>
+                    <p class="precio">1.319€</p>
+                </article>
+                <article class="producto">
+                    <figure>
+                        <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-card-40-17pro-202509_FMT_WHH?wid=508&hei=472&fmt=p-jpg&qlt=95&.v=WVVFRzUzVk1oblJhbW9PbGNSU25ja3doNjVzb1FWSTVwZWJJYThYTHlrNzQzbUlIR1RvazhDRHNOQlYvM3g2dFIwdkZSSnBZYjhOaHBpM2lkYTFBUEZHTmVoMWFVZloyU3lqdmZCOUFEeDF6K2N6UFd4K21VWHNnbWZBQ3hSanQ" alt="iPhone 17">
+                        <div class="star">
+                            <i class="fa-regular fa-star"></i>
+                            <p>Descatado</p>
+                        </div>
+                    </figure>
+                    <p class="tipo">Teléfono</p>
+                    <h3>iPhone 17 Pro Max</h3>
+                    <p class="idp">SKU: ZR-45B7</p>
+                    <p class="precio">1.469€</p>
+                </article> -->
+        </div>
+      </section>
+    </main>
+
+    <script src="./js/productos.js"></script>
+  </body>
+</html>
