@@ -52,5 +52,6 @@ Este proyecto demuestra cómo transformar una web estática en una aplicación i
 ## 📧 Contacto
 
 - **Autor:** Elia Galiana
-- **LinkedIn:** www.linkedin.com/in/elia-galiana-sanabria-74992431a
+- **LinkedIn:** www.linkedin.com/in/elia-galiana-sanabria
 - **Portofolio Web:** https://eliagaliana.github.io/elia-galiana.github.io/
+
